@@ -1,9 +1,14 @@
-name = "Together Optimized"
-author = "CherryQuartzio"
+name = "Fabulously Optimized"
+author = "robotkoer"
 
 [[Resource]]
 name = "Mod Menu Helper"
 filename = "Mod Menu Helper.zip"
+action = "override"
+
+[[Resource]]
+name = "Mod Menu Helper"
+filename = "ModMenuHelper.zip"
 action = "override"
 
 [[File]]

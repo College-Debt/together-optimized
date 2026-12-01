@@ -2,6 +2,18 @@
 
 Fork-specific notes for **Together Optimized** (College Debt SMP). Upstream Fabulously Optimized release notes live in the [upstream CHANGELOG](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/CHANGELOG.md).
 
+## 15.0.0-beta.5.1 (2026-12-01)
+
+Upstream FO version base changed (15.0.0-beta.4 -> 15.0.0-beta.5)
+
+### Fork mod status
+
+#### Minecraft 26.3
+
+- All fork mods present and up to date.
+
+_No fork-mod changes._
+
 ## 15.0.0-beta.4.2 (2026-11-24)
 
 Fork mods updated

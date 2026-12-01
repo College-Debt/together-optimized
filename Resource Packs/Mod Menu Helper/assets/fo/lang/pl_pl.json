@@ -1,6 +1,6 @@
 {
     "fo.resourcePack.modmenuhelper": "§7Pokazuje cechy modpacka w Menu Modów i opcjach§r",
-    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - mod Fabulously Optimized, lista dostępnych opcji",
+    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - mod Together Optimized, lista dostępnych opcji",
     "modmenu.dropInfo.line2": "§3§l📥§r - dodaj pakiet zasobów, aby wyświetlić efekt",
     "modmenu.summaryTranslation.animatica": "Niestandardowe Animacje OptiFine'a\n§3§l📥§r§8🛠 (tylko opcje zaawansowane)",
     "modmenu.summaryTranslation.betterblockentities": "Wydajniejsze skrzynie, znaki, łóżka itp.\n§9🛠§8 W ust. graficznych: obsługiwane bloki, animacje, ...",
@@ -55,7 +55,6 @@
     "menu.multiplayerOptions.lan": "LAN i Internet",
     "menu.multiplayerOptions.network.lan.tooltip": "Gracze korzystający z tej samej sieci mogą dołączyć do gry przez LAN; gracze z dowolnego miejsca na świecie mogą dołączyć, korzystając z udostępnionego przez ciebie adresu.",
     "accessibility.onboarding.screen.narrator": "",
-    "accessibility.onboarding.screen.title": "§6Witamy w §eFabulously Optimized§6!§r\n§f🪟§r Połączone tekstury, dyn. oświetlenie, lepsza trawa – zobacz §7Mody§r\n§e✨§r Shadery i fantazyjne paczki zasobów – wystarczy §7dodać i włączyć§r\n§5🎮§r Obsługa kontrolerów do gier – po prostu §7podłącz i używaj§r\n§3🛜§r Graj ze znajomymi – wciśnij §7Ustawienia świata...§r w tr. jednoosobowym",
-    "pack.dropInfo": "Dodatkowe funkcje paczek wspierane! Zobacz §fMody§r w celu uzyskania informacji.",
-    "options.languageAccuracyWarning": "§fPomóż w tłumaczeniu modpacka: §7https://download.fo/translate§r"
+    "accessibility.onboarding.screen.title": "Welcome to §7Together Optimized§r!\n\n§f🪟§r Connected Textures and Dynamic Lights - configure in §7Mods§r\n§a🏞§r Better Grass and fullscreen with Alt+Tab - enable in §7Video Settings§r\n§e✨§r Shaders and fancy resource packs - just §7add and enable§r\n§5🎮§r Game controllers supported - simply §7connect and use§r\n§3🛜§r Play with friends - press §7Open to Internet§r in singleplayer, or use voice chat\n§6🥽§r VR supported via Vivecraft when available\n\nPrivate pack for College Debt SMP.",
+    "pack.dropInfo": "Dodatkowe funkcje paczek wspierane! Zobacz §fMody§r w celu uzyskania informacji."
 }

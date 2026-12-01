@@ -1,6 +1,6 @@
 {
     "fo.resourcePack.modmenuhelper": "§7在模组菜单中显示整合包功能与选项§r",
-    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - Fabulously Optimized模组，可用选项列表",
+    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - Together Optimized模组，可用选项列表",
     "modmenu.dropInfo.line2": "§3§l📥§r——需加载自定义资源包方可生效",
     "modmenu.summaryTranslation.animatica": "OptiFine的自定义动画\n§3§l📥§r§8🛠（仅含高级选项）",
     "modmenu.summaryTranslation.betterblockentities": "更快地渲染箱子、告示牌、床等\n§9🛠§8在视频设置中配置：支持的方块、动画效果……",
@@ -55,7 +55,6 @@
     "menu.multiplayerOptions.lan": "局域网与互联网",
     "menu.multiplayerOptions.network.lan.tooltip": "同一网络下的玩家可通过局域网加入；世界各地的玩家可通过你分享的地址加入。",
     "accessibility.onboarding.screen.narrator": "",
-    "accessibility.onboarding.screen.title": "§6欢迎来到§eFabulously Optimized§6！§r\n§f🪟§r连接纹理、动态光源、更好的草地——详见§7模组§r\n§e✨§r光影与精美资源包——只需§7添加并启用§r\n§5🎮§r支持游戏手柄——§7连接即可使用§r\n§3🛜§r随时随地与好友同玩——在单人游戏中点击§7世界选项…§r",
-    "pack.dropInfo": "已支持资源包的额外功能！详情请见§f模组§r。",
-    "options.languageAccuracyWarning": "§f帮助我们翻译整合包：§7https://download.fo/translate§r"
+    "accessibility.onboarding.screen.title": "Welcome to §7Together Optimized§r!\n\n§f🪟§r Connected Textures and Dynamic Lights - configure in §7Mods§r\n§a🏞§r Better Grass and fullscreen with Alt+Tab - enable in §7Video Settings§r\n§e✨§r Shaders and fancy resource packs - just §7add and enable§r\n§5🎮§r Game controllers supported - simply §7connect and use§r\n§3🛜§r Play with friends - press §7Open to Internet§r in singleplayer, or use voice chat\n§6🥽§r VR supported via Vivecraft when available\n\nPrivate pack for College Debt SMP.",
+    "pack.dropInfo": "已支持资源包的额外功能！详情请见§f模组§r。"
 }

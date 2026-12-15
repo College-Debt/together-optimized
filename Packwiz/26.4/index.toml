@@ -6,7 +6,7 @@ hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
@@ -18,11 +18,11 @@ hash = "6b6628ff26eafe63cb2aa89891312a530b0fee406c180398405684570fd10ecf"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
+hash = "12b85e28fae029faee29a9ec8c825f76ea1b531815561f48389dc2c92fbd1f39"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
+hash = "8ac7fad69675d4752447b52395105dccacf5b62d38a7f2b90e400f8938db426c"
 
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
@@ -46,7 +46,7 @@ hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
@@ -138,7 +138,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
+hash = "12b85e28fae029faee29a9ec8c825f76ea1b531815561f48389dc2c92fbd1f39"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -150,7 +150,7 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
+hash = "8ac7fad69675d4752447b52395105dccacf5b62d38a7f2b90e400f8938db426c"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -261,6 +261,11 @@ hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "0983736b10134f1204b6e528ef951d6ddd4031ee6f548095d5ea2e20591b6563"
+metafile = true
+
+[[files]]
 file = "mods/dynamic_fps.pw.toml"
 hash = "6a15552f7bd3ab3683ccfbea035e1f6c737a69736072b1efc20522862cd6d7fa"
 metafile = true
@@ -356,6 +361,11 @@ hash = "df05f79d0cd1f20b454237ded69cf0dbdcf2e817982db64b3a40b244a42f1f8d"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
 metafile = true
@@ -366,8 +376,23 @@ hash = "15590ddf42aea6ac73b08c3aa5bcd9223596deb0027cf65986616b4a9f2537a7"
 metafile = true
 
 [[files]]
+file = "mods/reflex-antilag.pw.toml"
+hash = "b7a47a445e75aec3d0ca63bc3861a1fad86156a834be0d9f7dd87fa02c45a77c"
+metafile = true
+
+[[files]]
 file = "mods/renice-shot.pw.toml"
 hash = "bb3abcca07fd0385e43a8ea5389da8000b3a309ca120262ab008748be29f4985"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "826f292afbbad3a905119bc3e028f3f61f931b513906df324b41f959f92a79fc"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "84b93e9946c9fc7e32dbb3434b56c30542a13ae21eb44a11a67cd428080c78ab"
 metafile = true
 
 [[files]]
@@ -394,6 +419,10 @@ metafile = true
 file = "resourcepacks/Chat_Reporting_Helper.pw.toml"
 hash = "998d8177cd0375e70f960cf86d3b7986f7411212365e491827ef5085e242dc55"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "2bf31c48751065ba80e8bc2e4ae0abb33b213440852b30ccfc8cbc103a17e75b"
 
 [[files]]
 file = "resourcepacks/ModMenuHelper.zip"

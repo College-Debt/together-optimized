@@ -258,7 +258,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
+hash = "0f63e5c07ab02b5064410a2b1791a10fc749ade5ae82fafc4cf9ad1d39f609c1"
 metafile = true
 
 [[files]]
@@ -373,7 +373,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
+hash = "7172be35fa0b668edcb0599e6f507e92b14f13f3d90d2c99028e456fb2994a07"
 metafile = true
 
 [[files]]
@@ -413,7 +413,7 @@ metafile = true
 
 [[files]]
 file = "mods/reflex-antilag.pw.toml"
-hash = "9006beb450e4bffa96920f0d0d1c537af66bc7abaf0824a190f203294f0c9f1b"
+hash = "d8ff7e26050ec2957e7dfcbc798bcfc3d73ae6d2245861926d07163c6931f340"
 metafile = true
 
 [[files]]
@@ -433,7 +433,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
+hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
 metafile = true
 
 [[files]]
@@ -463,7 +463,7 @@ metafile = true
 
 [[files]]
 file = "mods/vivecraft.pw.toml"
-hash = "87dd2d316b4f8b58f0a980e98015733cba77412de3690c49a724c9a12c094592"
+hash = "3043d14f508c5bf3326bb7d6104036485efd56f538cee24537a84c3257a91ed4"
 metafile = true
 
 [[files]]
@@ -483,7 +483,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Mod Menu Helper.zip"
-hash = "d966d6153d2c446c9c2a8e22495bf04ec83c5e39ab4a493ba3cd8f45b5fba106"
+hash = "2bf31c48751065ba80e8bc2e4ae0abb33b213440852b30ccfc8cbc103a17e75b"
 
 [[files]]
 file = "resourcepacks/ModMenuHelper.zip"

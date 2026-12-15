@@ -1,16 +1,16 @@
 name = "Vivecraft"
-filename = "vivecraft-26.3-1.3.18-fabric.jar"
+filename = "vivecraft-26.3-1.3.19-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/wGoQDPN5/versions/eV5kQTVM/vivecraft-26.3-1.3.18-fabric.jar"
+url = "https://cdn.modrinth.com/data/wGoQDPN5/versions/CnGJjhJv/vivecraft-26.3-1.3.19-fabric.jar"
 hash-format = "sha512"
-hash = "f952c991d2a3a1b63c2746408e6a056b3db108e6f2cde33e2466d6228212bb9fbc667abaedce31943dcc0b7f04d1fe8e060fc8f32b92e34337a7c1fe33e8e761"
+hash = "66ceef34a46d06bb19387d3b5dfc1c21263ec45dba42302e82e56b2a048ca8cb73117e03fbd3f99e505e03d376dafdc462691b90f5374c1136be4191e9709a1f"
 
 [update]
 [update.modrinth]
 mod-id = "wGoQDPN5"
-version = "eV5kQTVM"
+version = "CnGJjhJv"
 
 [option]
 optional = true

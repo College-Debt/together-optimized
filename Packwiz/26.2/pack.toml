@@ -1,12 +1,12 @@
 name = "Fabulously Optimized"
 author = "robotkoer"
-version = "14.1.2"
+version = "14.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3242079446c3c901a454e0d043b8334eb112ddce39120bc96200742122cc8632"
+hash = "1b22b717d8079666a120035ac8ae44041fe09ab9fe356ab3a249559ac91ca856"
 
 [versions]
 fabric = "0.20.1"

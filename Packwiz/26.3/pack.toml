@@ -1,12 +1,12 @@
-name = "Together Optimized"
-author = "CherryQuartzio"
-version = "15.0.0-beta.6.1"
+name = "Fabulously Optimized"
+author = "robotkoer"
+version = "15.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "01b99e5449f3d5da6dc5c854d421ec3898ffc209696b39cc2d992aa312d47048"
+hash = "c1b6ea52cdf31bdf537e0dfe0feff12da8b3278439a24dad2bb7c956b8d505db"
 
 [versions]
 fabric = "0.20.1"

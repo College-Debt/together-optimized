@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
@@ -14,11 +14,11 @@ hash = "32070b1b54d15895311824c857bc8ee8c15ce8aa9df93fdf59be4754093577e2"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "54fe64bf23571a11d4a3700c2a1a7fa143d94299fc3dfc39ec0999aedd38f0fa"
+hash = "365764465883e629179cf5bb202a776928de4292fe3b8d8dd0ab43072a70a273"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "d3f339bf58c5ceaf51d8178a329527324927c942601690e4a0d80472f4691e55"
+hash = "8ac7fad69675d4752447b52395105dccacf5b62d38a7f2b90e400f8938db426c"
 
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
@@ -38,7 +38,7 @@ hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
@@ -130,7 +130,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "54fe64bf23571a11d4a3700c2a1a7fa143d94299fc3dfc39ec0999aedd38f0fa"
+hash = "365764465883e629179cf5bb202a776928de4292fe3b8d8dd0ab43072a70a273"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -142,7 +142,7 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "d3f339bf58c5ceaf51d8178a329527324927c942601690e4a0d80472f4691e55"
+hash = "8ac7fad69675d4752447b52395105dccacf5b62d38a7f2b90e400f8938db426c"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -348,6 +348,11 @@ hash = "df05f79d0cd1f20b454237ded69cf0dbdcf2e817982db64b3a40b244a42f1f8d"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
 metafile = true
@@ -365,6 +370,11 @@ metafile = true
 [[files]]
 file = "mods/rrls.pw.toml"
 hash = "36132a58340b03fad48bad57c57a49906b7cefaaca0683fc348310457d6e17cf"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
 metafile = true
 
 [[files]]
@@ -401,6 +411,10 @@ metafile = true
 file = "resourcepacks/Chat_Reporting_Helper.pw.toml"
 hash = "3da479a3177ec6c2fd651bfb3adc67fe74b970847bb1a8e824654d170454fc9b"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "b073cb67d5425caae991442b95531fc2afdb2c621c2434ab57b21af03c47dbf0"
 
 [[files]]
 file = "resourcepacks/ModMenuHelper.zip"

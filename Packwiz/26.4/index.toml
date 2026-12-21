@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
@@ -38,7 +38,7 @@ hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
-hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+hash = "52e35b13ef30428dd52e10f1083bff3e9d7e23e07b5e5c60229a13454aa0fd1f"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
@@ -253,6 +253,11 @@ hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "0983736b10134f1204b6e528ef951d6ddd4031ee6f548095d5ea2e20591b6563"
+metafile = true
+
+[[files]]
 file = "mods/dynamic_fps.pw.toml"
 hash = "6a15552f7bd3ab3683ccfbea035e1f6c737a69736072b1efc20522862cd6d7fa"
 metafile = true
@@ -348,6 +353,11 @@ hash = "df05f79d0cd1f20b454237ded69cf0dbdcf2e817982db64b3a40b244a42f1f8d"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
 metafile = true
@@ -358,8 +368,18 @@ hash = "15590ddf42aea6ac73b08c3aa5bcd9223596deb0027cf65986616b4a9f2537a7"
 metafile = true
 
 [[files]]
+file = "mods/reflex-antilag.pw.toml"
+hash = "2f41a96031854c9107f79cb94b77b117e2fae46133c2375c4ecacf5fdbc09f80"
+metafile = true
+
+[[files]]
 file = "mods/renice-shot.pw.toml"
 hash = "0ffe254b2c08f2f847c25f7ebd6869ce31645b925c0f3157adf33911b64a1847"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "826f292afbbad3a905119bc3e028f3f61f931b513906df324b41f959f92a79fc"
 metafile = true
 
 [[files]]
@@ -396,6 +416,10 @@ metafile = true
 file = "resourcepacks/Chat_Reporting_Helper.pw.toml"
 hash = "3da479a3177ec6c2fd651bfb3adc67fe74b970847bb1a8e824654d170454fc9b"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "2bf31c48751065ba80e8bc2e4ae0abb33b213440852b30ccfc8cbc103a17e75b"
 
 [[files]]
 file = "resourcepacks/ModMenuHelper.zip"

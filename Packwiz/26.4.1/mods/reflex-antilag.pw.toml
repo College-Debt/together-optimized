@@ -1,0 +1,13 @@
+name = "Reflex AntiLag"
+filename = "reflex-fabric-2.1.6+26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WTVzusYD/versions/REPo5X0V/reflex-fabric-2.1.6%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "ab34b0ae12f14db583a24e2296d590f7e7e874c6a1441b91addcd3ff4e66968667d3e385e2d2d5ec2667410039131f77e34af28a99dc623d69b90fc5495199b7"
+
+[update]
+[update.modrinth]
+mod-id = "WTVzusYD"
+version = "REPo5X0V"

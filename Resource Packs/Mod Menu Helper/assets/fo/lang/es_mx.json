@@ -1,6 +1,6 @@
 {
     "fo.resourcePack.modmenuhelper": "§7 Muestra las funciones del modpack en el menú de mods y en las opciones§r",
-    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - Fabulously Optimized Mod, lista de opciones disponibles",
+    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - Together Optimized Mod, lista de opciones disponibles",
     "modmenu.dropInfo.line2": "§3§l📥§r - añade un paquete de recursos para ver el efecto",
     "modmenu.summaryTranslation.animatica": "Animaciones personalizadas de OptiFine\n§3§l📥§r§8🛠 (solo opciones avanzadas)",
     "modmenu.summaryTranslation.betterblockentities": "Cofres, señales, camas, etc. más rápidos\n§9🛠§8 En Ajustes de Vídeo: bloques admitidos, animaciones, ...",
@@ -54,7 +54,6 @@
     "menu.multiplayerOptions.lan": "LAN e Internet",
     "menu.multiplayerOptions.network.lan.tooltip": "Los jugadores que estén en la misma red pueden unirse a través de LAN; los jugadores de cualquier parte del mundo pueden unirse a través de una dirección que tú compartas.",
     "accessibility.onboarding.screen.narrator": "",
-    "accessibility.onboarding.screen.title": "§6¡Bienvenidos a §eFabulously Optimized§6!§r\n§f🪟§r Texturas conectadas, luces dinámicas, mejor césped: consulta §7Mods§r\n§e✨§r Shaders y paquetes de recursos espectaculares: solo tienes que §7añadirlos y activarlos§r\n§5🎮§r Compatible con mandos de videojuegos: simplemente §7conéctalos y úsalos§r\n§3🛜§r Juega con amigos, estés donde estés: pulsa §7Opciones del mundo...§r en el modo para un jugador",
-    "pack.dropInfo": "¡Características de paquetes extra soportadas! Mira §fMods§r para obtener información.",
-    "options.languageAccuracyWarning": "§fAyúdanos a traducir el modpack: §7https://download.fo/translate§r"
+    "accessibility.onboarding.screen.title": "Welcome to §7Together Optimized§r!\n\n§f🪟§r Connected Textures and Dynamic Lights - configure in §7Mods§r\n§a🏞§r Better Grass and fullscreen with Alt+Tab - enable in §7Video Settings§r\n§e✨§r Shaders and fancy resource packs - just §7add and enable§r\n§5🎮§r Game controllers supported - simply §7connect and use§r\n§3🛜§r Play with friends - press §7Open to Internet§r in singleplayer, or use voice chat\n§6🥽§r VR supported via Vivecraft when available\n\nPrivate pack for College Debt SMP.",
+    "pack.dropInfo": "¡Características de paquetes extra soportadas! Mira §fMods§r para obtener información."
 }

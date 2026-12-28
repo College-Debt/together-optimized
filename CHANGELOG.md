@@ -2,6 +2,24 @@
 
 Fork-specific notes for **Together Optimized** (College Debt SMP). Upstream Fabulously Optimized release notes live in the [upstream CHANGELOG](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/CHANGELOG.md).
 
+## 16.1.0-alpha.3.1 (2026-12-28)
+
+Upstream FO version base changed (16.1.0-alpha.2 -> 16.1.0-alpha.3)
+
+### Fork mod status
+
+#### Minecraft 26.4.1
+
+Added:
+- `nvidium` → 0.4.5-beta1-26.4
+- `reflex-antilag` → 2.1.6+fabric-26.4.1
+- `shulkerboxtooltip` → 5.4.4+26.4-fabric
+- `distanthorizons` → 3.5.0-26.4.1
+
+Temporarily missing (no Fabric build for this MC version yet):
+- `vivecraft`
+- `vitrail-shaders`
+
 ## 16.1.0-alpha.2.1 (2026-12-21)
 
 Upstream FO version base changed (16.0.0-alpha.2 -> 16.1.0-alpha.2)

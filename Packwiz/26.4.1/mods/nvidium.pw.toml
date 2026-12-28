@@ -1,0 +1,18 @@
+name = "Nvidium"
+filename = "nvidium-0.4.5-beta1-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SfMw2IZN/versions/76ySPRdF/nvidium-0.4.5-beta1-26.4.jar"
+hash-format = "sha512"
+hash = "1929caf7a2e27a9f6f21f9ec7825827f9dfcab4cf21885a94fd5e76015d994d3b9d72406a868dea761b09515d869850b8f286bba385304a264d18960a523829b"
+
+[update]
+[update.modrinth]
+mod-id = "SfMw2IZN"
+version = "76ySPRdF"
+
+[option]
+optional = true
+default = false
+description = "Fast NVIDIA-only OpenGL rendering backend. Enable if using NVIDIA GPU on OpenGL (incompatible with Vulkan)."

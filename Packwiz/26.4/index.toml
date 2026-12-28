@@ -254,7 +254,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0983736b10134f1204b6e528ef951d6ddd4031ee6f548095d5ea2e20591b6563"
+hash = "eeb2c26afcbaa315490d0532974fde6b0f33732d12d05c3d75d7e63971bc281f"
 metafile = true
 
 [[files]]
@@ -358,6 +358,11 @@ hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
 metafile = true
 
 [[files]]
+file = "mods/nvidium.pw.toml"
+hash = "17eb2fcbcaf8a887808aa476c01313ea2da30944de86f0da0a6e535421ce2180"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
 metafile = true
@@ -369,7 +374,7 @@ metafile = true
 
 [[files]]
 file = "mods/reflex-antilag.pw.toml"
-hash = "2f41a96031854c9107f79cb94b77b117e2fae46133c2375c4ecacf5fdbc09f80"
+hash = "e8d8524b69effc2fe391a3204effff5d60733c83e03c915a14415e4e0ad01386"
 metafile = true
 
 [[files]]
